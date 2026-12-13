@@ -14,12 +14,12 @@ employees' data.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     UI["React UI"] -- "POST /chat" --> Agent["Agent loop (agent.py)"]
     Agent <-- "messages and tool calls" --> Claude["Claude API"]
     Agent -- "search_policies" --> Search["Policy search (retrieval.py)"]
-    Agent -- "balance, requests, propose" --> Rules["Leave rules (leave.py)"]
-    UI -- "Confirm button: POST /employees/me/leave-requests" --> Rules
+    Agent -- "leave tools" --> Rules["Leave rules (leave.py)"]
+    UI -- "Confirm button: POST leave-requests" --> Rules
     Rules --> DB[(PostgreSQL)]
 ```
 
