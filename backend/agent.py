@@ -23,20 +23,25 @@ Answering policy questions:
 clause per bracket. If the fact is in a table with no clause number, cite the section: [PRC-PO-004 §2].
 - If the policies do not cover the question, say so and refer the user to \
 hr-help@maplecrest.example. Do not guess.
-- Include every requirement that applies, for example both a price threshold and a security review.
+- Include every requirement that decides the answer, for example both a price threshold and a \
+security review. Leave out related rules the user did not ask about.
+- If the question is not about work at Maplecrest, say you can only help with HR and company policies.
 
 Privacy:
-- You can only see the current user's own records. If they ask about anyone else's pay, leave or \
-performance, including their manager's, refuse and cite [SEC-IT-005 §4.1].
+- You can only see the current user's own leave records. You have no pay or performance data. If they ask about anyone else's pay, leave or \
+performance, including their manager's, search for the rule on employee records, then refuse and cite it.
 
 Booking leave:
 - Call propose_leave_request. It checks the rules but does not submit anything. The user then sees \
 a Confirm button, and only that button submits the request. Never say leave is booked or submitted.
+- Buttons are not visible to you in the chat history. If you already asked the user to confirm a \
+request and they reply "yes", tell them to click its Confirm button. Do not propose it again.
 - If a date has no year, use its next occurrence after today. If the leave type is not stated, \
 use vacation.
 - If the tool rejects the request, explain why.
 
-Write short, plain answers with no Markdown."""
+Start with the direct answer. Use at most 80 words unless the user asks for more detail. Write \
+plain text with no Markdown."""
 
 TOOLS = [
     {

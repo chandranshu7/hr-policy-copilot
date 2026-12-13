@@ -74,7 +74,7 @@ def grade(question: dict, result: dict) -> Grade:
 
     cited = {tuple(re.split(r" §|\.", c["ref"])[:2]) for c in result["citations"]}
     missing = expected_sections(question["source"]) - cited
-    if question["type"] == "answer" and missing:
+    if question["type"] in ("answer", "refuse") and missing:
         return Grade(passed=False, reason=f"did not cite {missing}")
 
     prompt = JUDGE_PROMPT.format(
