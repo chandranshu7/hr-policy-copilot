@@ -1,0 +1,7 @@
+fastapi[standard]
+psycopg[binary]
+python-dotenv
+holidays
+fastembed
+anthropic>=1.0
+pytest

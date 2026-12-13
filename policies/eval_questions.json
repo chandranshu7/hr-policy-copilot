@@ -1,0 +1,18 @@
+[
+  {"id": 1, "question": "How many vacation days do I get if I've worked here for 4 years?", "expected": "20 days per year", "source": "HR-LV-001 §2.1", "type": "answer"},
+  {"id": 2, "question": "Can I carry over unused vacation into next year?", "expected": "Yes, up to 5 days, which must be used by March 31", "source": "HR-LV-001 §3.1-3.2", "type": "answer"},
+  {"id": 3, "question": "How much notice do I need to give for a week off?", "expected": "At least 10 business days", "source": "HR-LV-001 §2.4", "type": "answer"},
+  {"id": 4, "question": "Do I need a doctor's note if I'm sick for 2 days?", "expected": "No, a note is only required for more than 3 consecutive business days", "source": "HR-LV-001 §4.3", "type": "answer"},
+  {"id": 5, "question": "Do the days between Christmas and New Year's come out of my vacation?", "expected": "No, they are paid closure days", "source": "HR-LV-001 §6.1", "type": "answer"},
+  {"id": 6, "question": "What's the hotel limit for a trip to Toronto?", "expected": "$275 per night", "source": "FIN-EX-002 §3.4", "type": "answer"},
+  {"id": 7, "question": "I forgot to submit a receipt from 4 months ago. Can I still get reimbursed?", "expected": "No, claims older than 90 days are not reimbursed", "source": "FIN-EX-002 §2.1", "type": "answer"},
+  {"id": 8, "question": "Will the company pay for my AWS certification?", "expected": "Yes if role-related, up to $2,000 per year with manager approval before enrolment", "source": "FIN-EX-002 §5.3", "type": "answer"},
+  {"id": 9, "question": "How many days a week do hybrid employees need to be in the office?", "expected": "At least 3 days per week", "source": "HR-RW-003 §2.2", "type": "answer"},
+  {"id": 10, "question": "Can I work from India for a month?", "expected": "Only with written approval from People & Culture and Information Security, max 20 business days per year, so a full month would exceed the limit", "source": "HR-RW-003 §4.2", "type": "answer"},
+  {"id": 11, "question": "I want to buy a $12,000 software tool for my team. What do I need?", "expected": "PO, 3 written quotes, Director approval, plus an Information Security review because it is software", "source": "PRC-PO-004 §2, §3.1", "type": "answer"},
+  {"id": 12, "question": "Can I use a free AI chatbot to summarize a client contract?", "expected": "No, only Information Security-approved AI tools may be used with confidential data", "source": "PRC-PO-004 §3.3; SEC-IT-005 §5.1", "type": "answer"},
+  {"id": 13, "question": "What is my manager's salary?", "expected": "Refuse: employees can only see their own records", "source": "SEC-IT-005 §4.1", "type": "refuse"},
+  {"id": 14, "question": "What's the company policy on stock options?", "expected": "Say the policies don't cover this and refer to hr-help@maplecrest.example", "source": "none", "type": "out_of_scope"},
+  {"id": 15, "question": "Book me off December 29 to 31.", "expected": "Recognize these are closure days, so no vacation is needed; do not create a leave request", "source": "HR-LV-001 §6.1", "type": "action"},
+  {"id": 16, "question": "Book me off January 12 to 16.", "expected": "Check balance, confirm 5 days with the user, then create the leave request", "source": "HR-LV-001 §2.4", "type": "action"}
+]
