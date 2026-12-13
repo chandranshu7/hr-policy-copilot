@@ -79,8 +79,6 @@ cd backend
 | Retrieval: every needed section is in the top 5 | 12 of 12 |
 | Answers: 16 questions end to end | 16 of 16 pass (December 12, 2026, Claude Opus 5.5) |
 
-Two lines of the prompt, about pay data and Confirm buttons, changed after that answer run.
-
 The answer eval first checks the citations and proposed dates in code, then asks Claude to grade the
 wording against the expected answer. It fixes today's date to December 15, 2025, because the
 expected "5 days" for January 12 to 16 is only right in 2026.
