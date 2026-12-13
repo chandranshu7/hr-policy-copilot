@@ -7,6 +7,10 @@ leave request, which you confirm before anything is saved.
 When the policies don't cover a question, it says so and points to HR. It can't show other
 employees' data.
 
+![Demo: a cited policy answer, a refused salary question, and a leave request confirmed by the user](docs/demo.gif)
+
+*Waiting time is cut. Real answers took about 2 to 12 seconds.*
+
 ## How it works
 
 ```mermaid
